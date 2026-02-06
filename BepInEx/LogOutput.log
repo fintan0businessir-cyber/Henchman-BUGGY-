@@ -1,0 +1,29 @@
+[Message:   BepInEx] BepInEx 5.4.23.2 - Cuphead (11/8/2025 10:48:53 AM)
+[Info   :   BepInEx] Running under Unity v2017.4.9.7177439
+[Info   :   BepInEx] CLR runtime version: 2.0.50727.1433
+[Info   :   BepInEx] Supports SRE: True
+[Info   :   BepInEx] System platform: Bits64, Windows
+[Message:   BepInEx] Preloader started
+[Info   :   BepInEx] Loaded 1 patcher method from [BepInEx.Preloader 5.4.23.2]
+[Info   :   BepInEx] 1 patcher plugin loaded
+[Info   :   BepInEx] Patching [UnityEngine.CoreModule] with [BepInEx.Chainloader]
+[Message:   BepInEx] Preloader finished
+[Warning:  HarmonyX] AccessTools.Property: Could not find property for type UnityEngine.Application and name isBatchMode
+[Message:   BepInEx] Chainloader ready
+[Message:   BepInEx] Chainloader started
+[Info   :   BepInEx] 3 plugins to load
+[Info   :   BepInEx] Loading [Blender 1.0.0]
+[Info   :   Blender] Blender v1.0.0 was loaded.
+[Info   :   BepInEx] Loading [UnityExplorer 4.9.0]
+[Message:UnityExplorer] UnityExplorer 4.9.0 initializing...
+[Message:UnityExplorer] [UniverseLib] UniverseLib 1.5.1 initializing...
+[Message:UnityExplorer] [UniverseLib] Finished UniverseLib initial setup.
+[Warning:  HarmonyX] AccessTools.Method: Could not find method for type UnityEngine.Canvas and name get_renderingDisplaySize and parameters 
+[Info   :   BepInEx] Loading [CupheadPlugin 1.0.0]
+[Info   :CupheadPlugin] Plugin CupheadPlugin is loaded!
+[Message:   BepInEx] Chainloader startup complete
+[Message:UnityExplorer] [UniverseLib] Initialized Legacy Input support
+[Message:UnityExplorer] [UniverseLib] Loaded modern bundle for Unity 2017.4.9f1
+[Message:UnityExplorer] [UniverseLib] UniverseLib 1.5.1 initialized.
+[Message:UnityExplorer] Creating UI...
+[Message:UnityExplorer] UnityExplorer 4.9.0 (Mono) initialized.
